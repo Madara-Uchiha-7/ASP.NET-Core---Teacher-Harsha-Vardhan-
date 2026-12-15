@@ -1,2 +1,0 @@
-wwwroot\StyleSheet.css
-wwwroot\friends.js

@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\39. Map, MapGet, MapPost.props" />
-</Project>

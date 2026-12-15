@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\52. Multiple Action Methods.props" />
-</Project>

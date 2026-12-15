@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\48. WebRoot and UseStaticFiles.props" />
-</Project>

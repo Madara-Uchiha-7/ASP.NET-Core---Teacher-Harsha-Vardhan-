@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\22. HTTP Request Headers.props" />
-</Project>

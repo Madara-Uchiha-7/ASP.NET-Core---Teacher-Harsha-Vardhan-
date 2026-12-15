@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\32. Custom Middleware Extensions.props" />
-</Project>

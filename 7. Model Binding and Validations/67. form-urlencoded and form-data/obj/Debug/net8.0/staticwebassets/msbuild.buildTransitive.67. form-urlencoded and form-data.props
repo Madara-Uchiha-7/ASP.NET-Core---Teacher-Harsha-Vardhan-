@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\67. form-urlencoded and form-data.props" />
-</Project>

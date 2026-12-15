@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\57. IActionResult.props" />
-</Project>

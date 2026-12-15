@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\51. Creating Controllers.props" />
-</Project>

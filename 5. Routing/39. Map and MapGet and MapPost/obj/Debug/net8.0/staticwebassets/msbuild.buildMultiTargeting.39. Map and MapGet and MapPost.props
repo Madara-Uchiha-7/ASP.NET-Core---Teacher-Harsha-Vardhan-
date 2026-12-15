@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\39. Map and MapGet and MapPost.props" />
-</Project>

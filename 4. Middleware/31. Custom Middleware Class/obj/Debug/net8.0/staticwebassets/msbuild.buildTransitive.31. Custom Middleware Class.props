@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\31. Custom Middleware Class.props" />
-</Project>
